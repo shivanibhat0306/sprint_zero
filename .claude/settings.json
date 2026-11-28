@@ -1,9 +1,0 @@
-{
-  "$comment": "Claude Code project settings for the course. The tutor reads course files and keeps the learner's progress file without asking; any other edit still asks first (Claude Code's default).",
-  "permissions": {
-    "allow": [
-      "Read(./**)",
-      "Edit(./progress/**)"
-    ]
-  }
-}
