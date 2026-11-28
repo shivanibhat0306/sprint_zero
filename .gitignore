@@ -29,16 +29,14 @@ supabase/.branches/
 supabase/.temp/
 
 # Generated run artifacts
-# These are produced per user run and should not be committed from the root
-# of the repo. The exception is examples/mini-twenty/, which IS committed.
-/server/
-/client/
-/docs/scope.md
-/docs/reference-brief.md
-/docs/prd.md
-/docs/decisions.md
-/docs/user-stories.md
-/docs/api-contract.md
+# This repo is my Mini Actual submission, so the specs (docs/) and the
+# build (server/, client/) ARE committed. Keep their local-only files out:
+server/.venv/
+__pycache__/
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
 
 # Logs
 logs/

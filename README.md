@@ -1,3 +1,5 @@
+> **Reviewing Mini Actual?** This repo holds my Sprint Zero run (reference: Actual Budget). See [RUN.md](RUN.md) to start the app with one command, and [`docs/`](docs/) for the six specs. The rest of this README describes the Sprint Zero kit itself.
+
 <div align="center">
 
 # 🚀 Sprint Zero
